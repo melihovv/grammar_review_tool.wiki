@@ -20,7 +20,9 @@ Usefull commands
 - `npm run dev` Runs dev server with HMR enabled.
 - `npm run build` Builds client code.
 
-On every push to github repo travis runs
+On every push to github repo 
+styleci checks code style ([config](https://github.com/melihovv/grammar_review_tool/blob/master/.styleci.yml)) 
+and travis ([config](https://github.com/melihovv/grammar_review_tool/blob/master/.travis.yml)) runs
 - phpunit tests
 - phpcs check
 - phpmd check
