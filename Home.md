@@ -1,1 +1,1 @@
-Welcome to the grammar_review_tool wiki!
+Grammar review tool allows you and your collaborators to make review of your Lemon grammars.
