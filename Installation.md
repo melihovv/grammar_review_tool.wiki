@@ -7,6 +7,7 @@ Additional soft for install and build:
 - node.js, npm, yarn (yarn is not mandatory, but it more faster than npm)
 - composer
 
+Installation:
 - `git clone https://github.com/melihovv/grammar_review_tool/` or download project archive
 - `cd grammar_review_tool`
 - `cp .env.example .env`
