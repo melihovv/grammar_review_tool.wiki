@@ -1,0 +1,11 @@
+- `git clone https://github.com/melihovv/grammar_review_tool/`
+- `cd grammar_review_tool`
+- `cp .env.example .env`
+- `composer key:generate`
+- set `APP_ENV=production`
+- set database related variables
+- `composer install`
+- `yarn` (if you have not installed it yet, type `npm i -g yarn`)
+- `npm run build`
+- `php artisan serve`
+- go to [http://localhost:8000](http://localhost:8000)
