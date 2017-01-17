@@ -1,4 +1,13 @@
-- `git clone https://github.com/melihovv/grammar_review_tool/`
+Required soft:
+- php>=5.6.4
+- mysql or postgresql or sqlite
+- apache or hginx
+
+Additional soft for install and build:
+- node.js, npm, yarn (yarn is not mandatory, but it more faster than npm)
+- composer
+
+- `git clone https://github.com/melihovv/grammar_review_tool/` or download project archive
 - `cd grammar_review_tool`
 - `cp .env.example .env`
 - set `APP_ENV=production`
