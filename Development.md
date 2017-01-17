@@ -1,0 +1,30 @@
+In order to develop with Hot Module Replacement enabled
+- check that `APP_ENV!=production`
+- `npm run dev`
+- `php artisan serve`
+- go to [http://localhost:8000](http://localhost:8000).
+
+In order to make commits
+- take overview of [commitizen](https://github.com/commitizen/cz-cli) and then do commits by typing `git cz`
+
+In order to validate commit message you need to setup git hooks
+- `node node_modules/husky/bin/install.js` (assumed you already `yarn` or `npm install`)
+
+Usefull commands
+- `composer run phpunit` Runs phpunit tests.
+- `composer run phpcs` Checks code according to [phpcs-rules](https://github.com/melihovv/grammar_review_tool/blob/master/phpcs-rules.xml).
+- `composer run phpcbf` Automatically fix code according [phpcs-rules](https://github.com/melihovv/grammar_review_tool/blob/master/phpcs-rules.xml).
+- `composer run phpmd` Checks code according to [phpmd-rules](https://github.com/melihovv/grammar_review_tool/blob/master/phpmd-rules.xml)
+- `npm run unit` Runs karma tests.
+- `npm run lint` Runs eslint check according to [config](https://github.com/melihovv/grammar_review_tool/blob/master/.eslintrc.js).
+- `npm run dev` Runs dev server with HMR enabled.
+- `npm run build` Builds client code.
+
+On every push to github repo travis runs
+- phpunit tests
+- phpcs check
+- phpmd check
+- karma tests
+- eslint check
+
+[Travis builds](https://travis-ci.org/melihovv/grammar_review_tool)
