@@ -10,11 +10,12 @@ In order to make commits
 In order to validate commit message you need to setup git hooks
 - `node node_modules/husky/bin/install.js` (assumed you already `yarn` or `npm install`)
 
-Usefull commands
+Useful commands
 - `composer run phpunit` Runs phpunit tests.
 - `composer run phpcs` Checks code according to [phpcs-rules](https://github.com/melihovv/grammar_review_tool/blob/master/phpcs-rules.xml).
 - `composer run phpcbf` Automatically fix code according [phpcs-rules](https://github.com/melihovv/grammar_review_tool/blob/master/phpcs-rules.xml).
 - `composer run phpmd` Checks code according to [phpmd-rules](https://github.com/melihovv/grammar_review_tool/blob/master/phpmd-rules.xml)
+- `php artisan config:env-validator` Checks that necessary environment variables are provided in .env file.
 - `npm run unit` Runs karma tests.
 - `npm run lint` Runs eslint check according to [config](https://github.com/melihovv/grammar_review_tool/blob/master/.eslintrc.js).
 - `npm run dev` Runs dev server with HMR enabled.
@@ -30,3 +31,8 @@ and travis ([config](https://github.com/melihovv/grammar_review_tool/blob/master
 - eslint check
 
 [Travis builds](https://travis-ci.org/melihovv/grammar_review_tool)
+
+Useful routes
+- `/logs` Log viewer [local only]
+- `/api-tester` API tester [local only]
+- `/routes` List of routes [local only]
