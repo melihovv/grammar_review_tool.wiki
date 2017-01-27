@@ -19,3 +19,6 @@ Installation:
 - `npm run build`
 - `php artisan serve`
 - go to [http://localhost:8000](http://localhost:8000)
+
+Create admin user:
+- `php artisan create:user {name} {email} --admin`
