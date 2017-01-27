@@ -11,8 +11,8 @@ Installation:
 - `git clone https://github.com/melihovv/grammar_review_tool/` or download project archive
 - `cd grammar_review_tool`
 - `cp .env.example .env`
-- set `APP_ENV=production`
-- set database related variables
+- set `APP_ENV=production` in .env file
+- set database related variables in .env file
 - `composer install`
 - `php artisan key:generate`
 - `yarn` (if you have not installed it yet, type `npm i -g yarn`)
