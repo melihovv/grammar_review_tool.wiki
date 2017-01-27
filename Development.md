@@ -1,5 +1,6 @@
 In order to develop with Hot Module Replacement enabled
 - check that `APP_ENV!=production`
+- if your hmr server run not on this address `http://localhost:8080`, you can specify `HMR_SERVER` variable in .env file
 - `npm run dev`
 - `php artisan serve`
 - go to [http://localhost:8000](http://localhost:8000).
