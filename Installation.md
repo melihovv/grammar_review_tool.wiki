@@ -15,6 +15,7 @@ Installation:
 - set database related variables in .env file
 - `composer install`
 - `php artisan key:generate`
+- `php artisan migrate`
 - `yarn` (if you have not installed it yet, type `npm i -g yarn`)
 - `npm run build`
 - `php artisan serve`
