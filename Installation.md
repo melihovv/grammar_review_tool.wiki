@@ -4,7 +4,7 @@ Required soft:
 - apache or hginx
 
 Additional soft for install and build:
-- node.js, npm, yarn (yarn is not mandatory, but it more faster than npm)
+- node.js (`>=v6`), npm, yarn (yarn is not mandatory, but it more faster than npm)
 - composer
 
 Installation:
