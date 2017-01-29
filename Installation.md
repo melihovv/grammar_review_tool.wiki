@@ -30,6 +30,9 @@
     - MAIL_ENCRYPTION
     - MAIL_FROM_ADDRESS
     - MAIL_FROM_NAME
+- Set reCaptcha related variables in .env file
+    - NOCAPTCHA_SECRET
+    - NOCAPTCHA_SITEKEY
 - Generate a new application key: `php artisan key:generate`
 - Create tables in db: `php artisan migrate`
 - Install npm dependencies: `yarn` (if you have not installed it yet, type: `npm i -g yarn`)
