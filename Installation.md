@@ -1,25 +1,39 @@
-Required soft:
+## Required soft
 - php>=5.6.4
 - mysql or postgresql or sqlite
 - apache or hginx
 
-Additional soft for install and build:
+## Additional soft for install and build
 - node.js (`>=v6`), npm, yarn (yarn is not mandatory, but it more faster than npm)
 - composer
+- git (not mandatory)
 
-Installation:
-- `git clone https://github.com/melihovv/grammar_review_tool/` or download project archive
-- `cd grammar_review_tool`
-- `cp .env.example .env`
-- set `APP_ENV=production` in .env file
-- set database related variables in .env file
-- `composer install`
-- `php artisan key:generate`
-- `php artisan migrate`
-- `yarn` (if you have not installed it yet, type `npm i -g yarn`)
-- `npm run build`
-- `php artisan serve`
-- go to [http://localhost:8000](http://localhost:8000)
+## Installation
+- Clone project with git or download archive
+- Change directory to project: `cd grammar_review_tool`
+- Install composer dependencies: `composer install`
+- Generate .env file from .env.example: `cp .env.example .env`
+- Set `APP_ENV=production` in .env file
+- Set database related variables in .env file
+    - DB_CONNECTION
+    - DB_HOST
+    - DB_PORT
+    - DB_DATABASE
+    - DB_USERNAME
+    - DB_PASSWORD
+- Set mail related variables in .env file
+    - MAIL_DRIVER
+    - MAIL_HOST
+    - MAIL_PORT
+    - MAIL_USERNAME
+    - MAIL_PASSWORD
+    - MAIL_ENCRYPTION
+    - MAIL_FROM_ADDRESS
+    - MAIL_FROM_NAME
+- Generate a new application key: `php artisan key:generate`
+- Create tables in db: `php artisan migrate`
+- Install npm dependencies: `yarn` (if you have not installed it yet, type: `npm i -g yarn`)
+- Build static assets: `npm run build`
+- Create admin user: `php artisan create:user {name} {email} --admin`
 
-Create admin user:
-- `php artisan create:user {name} {email} --admin`
+That is all! Now go to the browser.
