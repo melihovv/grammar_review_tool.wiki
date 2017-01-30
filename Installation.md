@@ -40,3 +40,16 @@
 - Create admin user: `php artisan create:user {name} {email} --admin`
 
 That is all! Now go to the browser.
+
+## Apache HTTP Server configuration
+In case you use Apache web server the following .htaccess config might be useful for you
+```apache
+Allow from all
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteCond %{REQUEST_FILENAME} !-f    
+    RewriteBase  /Folder where app is located/
+    RewriteRule "^(.*)$" index.php [L]
+</IfModule>
+```
