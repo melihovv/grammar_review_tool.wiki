@@ -42,7 +42,7 @@
 That is all! Now go to the browser.
 
 ## If site is not in document root
-In case you configure your server to serve site not from document root, then you use url like `http://example.com/grammar-review-tool/public` instead of `http://grammar-review-tool.com` to access site. If so you need to specify additional variable when you build static assets. Instead of `npm run build` type `ASSETS_PUBLIC_PATH='/grammar-erview-tool/public/assets/' npm run build`
+In case you configure your server to serve site not from document root, then you use url like `http://example.com/grammar-review-tool/public` instead of `http://grammar-review-tool.com` to access site. If so you need to specify additional variable when you build static assets. Instead of `npm run build` type `ASSETS_PUBLIC_PATH='/grammar-review-tool/public/assets/' npm run build`
 
 ## Apache HTTP Server configuration
 In case you use Apache web server the following .htaccess config might be useful for you
