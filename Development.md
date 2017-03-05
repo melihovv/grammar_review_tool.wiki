@@ -37,3 +37,29 @@ Useful routes
 - `/logs` Log viewer [local only]
 - `/api-tester` API tester [local only]
 - `/routes` List of routes [local only]
+
+To run dusk tests:
+- create .env.dusk.testing with the following content
+```
+APP_ENV=testing
+APP_KEY=app_key
+APP_DEBUG=true
+APP_LOG_LEVEL=debug
+APP_URL=http://localhost:8001
+
+DB_CONNECTION="mysql"
+DB_HOST="127.0.0.1"
+DB_PORT=3306
+DB_DATABASE=db_for_testing
+DB_USERNAME=root
+DB_PASSWORD=
+
+CACHE_DRIVER="file"
+SESSION_DRIVER="file"
+QUEUE_DRIVER="sync"
+
+MAIL_DRIVER=log
+```
+instead of mysql you may want to use sqlite
+- `php artisan serve --env=dusk.testing --port=8001`
+- `php artisan dusk --env=dusk.testing`
