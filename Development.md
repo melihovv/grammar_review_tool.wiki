@@ -1,17 +1,17 @@
-In order to develop with Hot Module Replacement enabled
+### In order to develop with Hot Module Replacement enabled
 - check that `APP_ENV!=production`
 - if your hmr server run not on this address `http://localhost:8080`, you can specify `HMR_SERVER` variable in .env file
 - `npm run dev`
 - `php artisan serve`
 - go to [http://localhost:8000](http://localhost:8000).
 
-In order to make commits
+### In order to make commits
 - take overview of [commitizen](https://github.com/commitizen/cz-cli) and then do commits by typing `git cz`
 
-In order to validate commit message you need to setup git hooks
+### In order to validate commit message you need to setup git hooks
 - `node node_modules/husky/bin/install.js` (assumed you already `yarn` or `npm install`)
 
-Useful commands
+### Useful commands
 - `composer run phpunit` Runs phpunit tests.
 - `composer run phpcs` Checks code according to [phpcs-rules](https://github.com/melihovv/grammar_review_tool/blob/master/phpcs-rules.xml).
 - `composer run phpcbf` Automatically fix code according [phpcs-rules](https://github.com/melihovv/grammar_review_tool/blob/master/phpcs-rules.xml).
@@ -33,12 +33,12 @@ and travis ([config](https://github.com/melihovv/grammar_review_tool/blob/master
 
 [Travis builds](https://travis-ci.org/melihovv/grammar_review_tool)
 
-Useful routes
+### Useful routes
 - `/logs` Log viewer [local only]
 - `/api-tester` API tester [local only]
 - `/routes` List of routes [local only]
 
-To run dusk tests:
+### To run dusk tests:
 - create .env.dusk.testing with the following content
 ```
 APP_ENV=testing
@@ -61,5 +61,6 @@ QUEUE_DRIVER="sync"
 MAIL_DRIVER=log
 ```
 instead of mysql you may want to use sqlite
+- `npm run build`
 - `php artisan serve --env=dusk.testing --port=8001`
 - `php artisan dusk --env=dusk.testing`
