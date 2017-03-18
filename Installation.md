@@ -78,3 +78,6 @@ numprocs=3
 redirect_stderr=true
 stdout_logfile=/var/log/supervisor/grt-queue.log
 ```
+
+## Sentry
+If you want to use [sentry](https://sentry.io) for real time error tracking, simply provide SENTRY_DSN variable in .env file.
