@@ -14,6 +14,7 @@
 - Install composer dependencies: `composer install`
 - Generate .env file from .env.example: `cp .env.example .env`
 - Set `APP_ENV=production` in .env file
+- Set `APP_URL=your-domain.name`
 - Set database related variables in .env file
     - DB_CONNECTION
     - DB_HOST
@@ -30,6 +31,7 @@
     - MAIL_ENCRYPTION
     - MAIL_FROM_ADDRESS
     - MAIL_FROM_NAME
+    - MAIL_NOREPLY
 - Set reCaptcha related variables in .env file
     - NOCAPTCHA_SECRET
     - NOCAPTCHA_SITEKEY
@@ -55,4 +57,24 @@ Allow from all
     RewriteBase  /Folder where app is located/
     RewriteRule "^(.*)$" index.php [L]
 </IfModule>
+```
+
+## Queue driver
+For execution of a time consuming task (such as sending email) you may use several queue drivers:
+- sync - a synchronous driver that will execute jobs immediately (not recommended in production environment)
+- database
+- redis
+- others (more info in [docs](https://laravel.com/docs/5.4/queues#introduction))
+
+If you choose database or redis driver, you will also need a process monitor, such as supervisor. This is example of configuration file for supervisor `grt.conf`
+```
+[program:grt-queue]
+process_name=%(program_name)s_%(process_num)02d
+command=php /var/www/grt/artisan queue:work --tries=3 --sleep=5 --daemon
+autostart=true
+autorestart=true
+user=www-data
+numprocs=3
+redirect_stderr=true
+stdout_logfile=/var/log/supervisor/grt-queue.log
 ```
